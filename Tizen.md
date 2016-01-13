@@ -1,7 +1,7 @@
 ## Tizen 3.0 on Raspberry Pi 2
 Source: http://blogs.s-osg.org/tizen-rpi2-now-supporting-3d-acceleration/
 
-_status: working, not finished_
+_status: working on this task, not finished_
 
 ### Get the source
 ```
