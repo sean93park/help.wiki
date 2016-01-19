@@ -11,4 +11,9 @@ To use
 ```
 git lg
 ```
+or
+```
+git lg -p
+```
+
 
