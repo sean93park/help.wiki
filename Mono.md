@@ -1,0 +1,35 @@
+## Build Mono from source
+
+### Get the source
+```
+git clone https://github.com/mono/mono.git
+cd mono
+```
+checkout latest version(4.2.2.10 as of writing this, from tag) and checkout as mono-4.2.2.10-ts.
+```
+git checkout mono-4.2.2.10
+git checkout -b mono-4.2.2.10-ts
+```
+
+### Build
+
+May have to init git sub modules if `git://` is blocked, if behind firewall.
+Edit `.gitmodules` file and change `git://` to `https://`
+
+Prepare
+```
+export PREFIX=/opt/local
+PATH=$PREFIX/bin:$PATH
+./autogen.sh --prefix=$PREFIX
+# download monolite at mcs/class/lib/monolite
+make get-monolite-latest
+```
+
+Build and install
+```
+make -j2
+sudo make install
+```
+
+### Reference
+* http://www.mono-project.com/docs/compiling-mono/linux/
