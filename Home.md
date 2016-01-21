@@ -1,6 +1,6 @@
 Welcome to the help wiki!
 
-### Learning C#
+### Learning C-sharp
 http://www.tutorialspoint.com/csharp/index.htm
 
 
