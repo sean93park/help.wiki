@@ -23,7 +23,7 @@ configure
 
 make
 ```
-make -j4
+make
 ```
 
 **under construction**
