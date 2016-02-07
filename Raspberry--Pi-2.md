@@ -59,7 +59,7 @@ Swap:         4095          0       4095
 ```
 
 
-## gcc-5.3.0 in RPi2
+## gcc-5.3.0 in RPi2(rasbian)
 
 Reference
 * http://www.linuxfromscratch.org/blfs/view/cvs/general/gcc.html
@@ -78,8 +78,11 @@ cd    ../gcc-build
 
 configure
 ```
-../gcc-5.3.0/configure --prefix=/usr/local --disable-multilib \
---with-system-zlib --enable-languages=c,c++
+export CFLAGS="-mfloat-abi=hard -I/usr/include/arm-linux-gnueabihf"
+export C_INCLUDE_PATH=/usr/include/arm-linux-gnueabihf
+export LIBRARY_PATH=/usr/lib/arm-linux-gnueabihf
+../gcc-5.3.0/configure --prefix=/usr/local \
+--disable-multilib --with-system-zlib --enable-languages=c,c++
 ```
 
 make
