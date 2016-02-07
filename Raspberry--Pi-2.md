@@ -1,3 +1,64 @@
+## Ubuntu Mate on RPi2
+
+Follow: https://ubuntu-mate.org/raspberry-pi/
+
+### install
+* using 32G microSD
+* follow setup of ubuntu 15.10
+* open a terminal, mouse can be quite slow so be patient, disable window
+```
+graphical disable
+```
+* reboot
+
+### add swap
+* adding 4G swap with fdisk, start 54132736, end 62521343
+```
+/dev/mmcblk0p1 *        2048   133119  131072   64M  c W95 FAT32 (LBA)
+/dev/mmcblk0p2        133120  7679999 7546880  3.6G 83 Linux
+/dev/mmcblk0p4      54132736 62521343 8388608    4G 83 Linux
+```
+* reboot
+
+### resize root-fs
+* resize root fs with fdisk
+```
+sudo fdisk /dev/mmcblk0
+```
+* inside fdisk commands,
+  * delete second (d,2)
+  * re-create using defaults (n, p, 2, enter, enter, w)
+* reboot again
+* resize root file system
+```
+sudo resize2fs /dev/mmcblk0p2
+```
+* reboot again
+
+### enable swap
+* make swap
+```
+sudo mkswap /dev/mmcblk0p4
+```
+* get UUID and turn on
+```
+sudo blkid /dev/mmcblk0p4
+sudo swapon -U 4d85263f-104d-4b61-b906-30b58762c38f
+```
+* add to /etc/fstab, something like this
+```
+UUID=4d85263f-104d-4b61-b906-30b58762c38f    none    swap    sw      0   0
+```
+* reboot and check
+```
+$ free -m
+             total       used       free     shared    buffers     cached
+Mem:           925        170        755          6         20         95
+-/+ buffers/cache:         54        871
+Swap:         4095          0       4095
+```
+
+
 ## gcc-5.3.0 in RPi2
 
 Reference
