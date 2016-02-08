@@ -1,4 +1,4 @@
-## Ubuntu Mate on RPi2
+## Ubuntu Mate 15.10 on RPi2
 
 Follow: https://ubuntu-mate.org/raspberry-pi/
 
@@ -58,8 +58,21 @@ Mem:           925        170        755          6         20         95
 Swap:         4095          0       4095
 ```
 
+## eth0 ?
 
-## gcc-5.3.0 in RPi2(rasbian)
+```
+[    6.060917] smsc95xx 1-1.1:1.0 enxb827eb87bf26: renamed from eth0
+[    6.386949] smsc95xx 1-1.1:1.0 enxb827eb87bf26: hardware isn't capable of remote wakeup
+[    6.387729] IPv6: ADDRCONF(NETDEV_UP): enxb827eb87bf26: link is not ready
+[    7.919077] IPv6: ADDRCONF(NETDEV_CHANGE): enxb827eb87bf26: link becomes ready
+[    7.920961] smsc95xx 1-1.1:1.0 enxb827eb87bf26: link up, 100Mbps, full-duplex, lpa 0xCDE1
+```
+name of ethernet is `enxb827eb87bf26`. where and why?
+
+to give a static ip through `/etc/network/interfaces`, use this name.
+
+
+## gcc-5.3.0 in RPi2 (on old rasbian)
 
 Reference
 * http://www.linuxfromscratch.org/blfs/view/cvs/general/gcc.html
