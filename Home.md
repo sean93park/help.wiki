@@ -9,3 +9,6 @@ open remote server in desktop nautilus
 ```
 nautilus-connect-server
 ```
+
+### emacs
+http://www.gnu.org/software/emacs/manual/html_node/emacs/index.html
