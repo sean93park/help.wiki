@@ -14,18 +14,12 @@ graphical disable
 ### add swap
 * adding 4G swap with fdisk, start 54132736, end 62521343
 ```
-Disk /dev/mmcblk0: 29.8 GiB, 32010928128 bytes, 62521344 sectors
-Units: sectors of 1 * 512 = 512 bytes
-Sector size (logical/physical): 512 bytes / 512 bytes
-I/O size (minimum/optimal): 512 bytes / 512 bytes
-Disklabel type: dos
-Disk identifier: 0xe15701c4
-
 Device         Boot    Start      End  Sectors  Size Id Type
-/dev/mmcblk0p1 *        2048   133119   131072   64M  c W95 FAT32 (LBA)
-/dev/mmcblk0p2        133120 54132735 53999616 25.8G 83 Linux
-/dev/mmcblk0p4      54132736 62521343  8388608    4G 82 Linux swap / Solaris
+/dev/mmcblk0p1 *        2048   133119  131072   64M  c W95 FAT32 (LBA)
+/dev/mmcblk0p2        133120  7679999 7546880  3.6G 83 Linux
+/dev/mmcblk0p4      54132736 62521343 8388608    4G 82 Linux swap / Solaris
 ```
+
 * reboot
 
 ### resize root-fs
