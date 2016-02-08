@@ -20,12 +20,12 @@ git lg -p
 ## Import SVN
 
 for example, freertos from http://sourceforge.net/p/freertos/code/HEAD/tree/trunk/
-* url svn source url is svn://svn.code.sf.net/p/freertos/code/trunk
-* fetch svn source, base url not the `trunk`
+* source url is svn://svn.code.sf.net/p/freertos/code/trunk
+* fetch svn with base url not the `trunk` itself, as using `-s` option.
 ```
 git svn -s svn://svn.code.sf.net/p/freertos/code freertos.svn
 ```
-* create a repo in github
+* create a repo in github.com homepage.
 * add origin and push
 ```
 git remote add origin git@github.com:sean93park/freertos.git
