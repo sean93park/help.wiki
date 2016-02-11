@@ -89,6 +89,12 @@ tmpfs   /var/log    tmpfs    defaults,noatime,nosuid,mode=0755,size=100m    0 0
 2), remove all /var/log files and folders.
 * not necessary but will save disk
 
+3) and `tmp` also
+```
+tmpfs   /tmp        tmpfs    defaults,noatime,nosuid,mode=0777,size=96m    0 0
+tmpfs   /var/tmp    tmpfs    defaults,noatime,nosuid,size=30m    0 0
+```
+
 
 ## gcc-5.3.0 in RPi2 (on old rasbian)
 
