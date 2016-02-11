@@ -74,6 +74,21 @@ name of ethernet is `enxb827eb87bf26`. where and why?
 to give a static ip through `/etc/network/interfaces`, use this name.
 
 
+## tmpfs
+
+Using ram disk to prevent sd-card worn-out
+* ref: http://www.zdnet.com/article/raspberry-pi-extending-the-life-of-the-sd-card/
+* all logs won't be saved when power-off.
+* do it with your own risk.
+
+1), add to `/etc/fstab`
+```
+tmpfs   /var/log    tmpfs    defaults,noatime,nosuid,mode=0755,size=100m    0 0
+```
+2), remove all /var/log files and folders.
+* not necessary but will save disk
+
+
 ## gcc-5.3.0 in RPi2 (on old rasbian)
 
 Reference
