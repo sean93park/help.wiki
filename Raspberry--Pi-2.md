@@ -80,6 +80,7 @@ Using ram disk to prevent sd-card worn-out
 * ref: http://www.zdnet.com/article/raspberry-pi-extending-the-life-of-the-sd-card/
 * all logs won't be saved when power-off.
 * do it with your own risk.
+* turn on swap on sd-card and moving /var/log to tmpfs is non-sense... :)
 
 1), add to `/etc/fstab`
 ```
