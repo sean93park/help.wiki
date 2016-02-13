@@ -1,5 +1,10 @@
 ## Build Mono from source
 
+### Prerequisite
+```
+sudo apt-get install build-essential git autoconf libtool automake
+```
+
 ### Get the source
 ```
 git clone https://github.com/mono/mono.git
