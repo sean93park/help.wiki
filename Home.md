@@ -17,3 +17,11 @@ google `universal usb installer`
 
 ### emacs
 http://www.gnu.org/software/emacs/manual/html_node/emacs/index.html
+
+
+### Sublime Text 2
+* https://github.com/SublimeText/TrailingSpaces
+* http://stackoverflow.com/questions/10153998/sublime-text-2-view-whitespace-characters
+
+
+
