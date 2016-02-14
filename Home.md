@@ -10,6 +10,16 @@ open remote server in desktop nautilus
 nautilus-connect-server
 ```
 
+##### New Ubuntu
+
+```
+sudo apt-get update
+sudo apt-get install ssh vim samba
+sudo smbpasswd –a <userid>
+sudo vi /etc/samba/smb.conf
+(enable home)
+```
+
 ### Bootable USB
 google `universal usb installer`
 * http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/
