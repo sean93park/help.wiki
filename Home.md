@@ -5,7 +5,7 @@ http://www.tutorialspoint.com/csharp/index.htm
 
 
 ### Ubuntu
-open remote server in desktop nautilus
+* open remote server in desktop nautilus
 ```
 nautilus-connect-server
 ```
@@ -19,6 +19,7 @@ sudo smbpasswd –a <userid>
 sudo vi /etc/samba/smb.conf
 (enable home)
 ```
+AND dont't upgrade! It'll break versions when installing packages - Ubuntu 14.04.03 x86-64
 
 ### Bootable USB
 google `universal usb installer`
