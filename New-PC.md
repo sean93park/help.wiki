@@ -1,6 +1,7 @@
 ### Settings
 
 ##### Show Computer at desktop
+* Personal
 
 ##### Wheel invert
 ```
@@ -16,5 +17,6 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\HID\(something)\(another)\Devic
 "Scancode Map"=hex:00,00,00,00,   00,00,00,00,   02,00,00,00,   1d,00,3a,00,  00,00,00,00
 ```
 
+##### Visual Studio 2015 Install
 
 ##### Install GOM player
