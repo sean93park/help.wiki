@@ -11,5 +11,10 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\HID\(something)\(another)\Devic
 * Reboot
 
 ##### Map Caps lock to CTRL
+```
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Keyboard Layout]
+"Scancode Map"=hex:00,00,00,00,   00,00,00,00,   02,00,00,00,   1d,00,3a,00,  00,00,00,00
+```
+
 
 ##### Install GOM player
