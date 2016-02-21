@@ -1,6 +1,7 @@
 ### Settings
 
-##### Show Computet a
+##### Show Computer at desktop
+
 ##### Wheel invert
 ```
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\HID\(something)\(another)\Device Parameters
@@ -9,4 +10,6 @@ HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\HID\(something)\(another)\Devic
 * Set `FlipFlopWheel` to 1
 * Reboot
 
-##### GOM player
+##### Map Caps lock to CTRL
+
+##### Install GOM player
