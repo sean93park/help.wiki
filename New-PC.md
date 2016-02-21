@@ -1,5 +1,6 @@
 ### Settings
 
+##### Show Computet a
 ##### Wheel invert
 ```
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\HID\(something)\(another)\Device Parameters
