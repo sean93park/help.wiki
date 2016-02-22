@@ -3,6 +3,11 @@
 ##### Show Computer at desktop
 * Personal
 
+##### Custom background color
+```
+control /name Microsoft.Personalization /page pageWallpaper
+```
+
 ##### Wheel invert
 ```
 HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Enum\HID\(something)\(another)\Device Parameters
