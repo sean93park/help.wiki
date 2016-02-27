@@ -33,6 +33,7 @@ Prepare
 export PREFIX=/opt/local
 PATH=$PREFIX/bin:$PATH
 ./autogen.sh --prefix=$PREFIX
+
 # download monolite at mcs/class/lib/monolite
 make get-monolite-latest
 ```
