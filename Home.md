@@ -11,15 +11,30 @@ nautilus-connect-server
 ```
 
 ##### New Ubuntu
-
+setup
 ```
 sudo apt-get update
-sudo apt-get install ssh vim samba
+sudo apt-get install ssh vim samba git build-essential
 sudo smbpasswd –a <userid>
 sudo vi /etc/samba/smb.conf
 (enable home)
 ```
 AND dont't upgrade! It'll break versions when installing packages - Ubuntu 14.04.03 x86-64
+
+#### usb disk to some place
+edit `/etc/fstab`
+```
+UUID=e94d9f59-7adb-47fc-85bc-2baf274db309 /home/(myid)/usbdisk ext4 noauto,exec,rw,user 0 2
+```
+
+#### git
+
+##### config
+
+```
+$ git config --global user.name "John Doe"
+$ git config --global user.email johndoe@example.com
+```
 
 ### Bootable USB
 google `universal usb installer`
