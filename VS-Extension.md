@@ -7,6 +7,8 @@ One sample; `Package Intellisense`
 Another blog; 
 - http://blog.robertgreyling.com/2010/05/sparksense-getting-started-wheres.html
 
+VisualStudio.com tutorial
+- https://www.visualstudio.com/en-us/integrate/ide/extensions/overview
 
 ##### Adding extension
 - http://stackoverflow.com/questions/15657525/extending-vs2012-javascript-intellisense-with-custom-icompletionsourceprovider
