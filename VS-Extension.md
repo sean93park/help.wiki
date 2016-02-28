@@ -28,4 +28,4 @@ The reason your extension isn't getting composed is you haven't added it as MEF 
 
 ##### Sample, Walkthrough: Displaying QuickInfo Tooltips
 
-https://msdn.microsoft.com/en-us/library/ee197646.aspx
+- https://msdn.microsoft.com/en-us/library/ee197646.aspx
