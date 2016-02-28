@@ -9,6 +9,8 @@ Another blog;
 
 VisualStudio.com tutorial
 - https://www.visualstudio.com/en-us/integrate/ide/extensions/overview
+Hello World tutorial
+- https://www.visualstudio.com/integrate/ide/extensions/hello_world
 
 ##### Adding extension
 - http://stackoverflow.com/questions/15657525/extending-vs2012-javascript-intellisense-with-custom-icompletionsourceprovider
