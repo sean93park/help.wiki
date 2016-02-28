@@ -9,6 +9,7 @@ Another blog;
 
 VisualStudio.com tutorial
 - https://www.visualstudio.com/en-us/integrate/ide/extensions/overview
+
 Hello World tutorial
 - https://www.visualstudio.com/integrate/ide/extensions/hello_world
 
