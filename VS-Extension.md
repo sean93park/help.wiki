@@ -25,3 +25,7 @@ The reason your extension isn't getting composed is you haven't added it as MEF 
 5. choose "project in current solution
 6. choose your extension project
 ```
+
+##### Sample, Walkthrough: Displaying QuickInfo Tooltips
+
+https://msdn.microsoft.com/en-us/library/ee197646.aspx
