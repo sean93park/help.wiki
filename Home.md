@@ -1,9 +1,14 @@
 Welcome to the help wiki!
 
+***
 ### Learning C&#35;
-http://www.tutorialspoint.com/csharp/index.htm
+* http://www.tutorialspoint.com/csharp/index.htm
 
+##### Learn C# and .NET Apps for Windows
 
+* [Tutorial 1: Create a Picture Viewer](https://msdn.microsoft.com/en-us/library/dd492135.aspx)
+
+***
 ### Ubuntu
 * open remote server in desktop nautilus
 ```
@@ -36,15 +41,16 @@ $ git config --global user.name "John Doe"
 $ git config --global user.email johndoe@example.com
 ```
 
+***
 ### Bootable USB
 google `universal usb installer`
 * http://www.pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/
 
-
+***
 ### emacs
 http://www.gnu.org/software/emacs/manual/html_node/emacs/index.html
 
-
+***
 ### Sublime Text 2
 * https://github.com/SublimeText/TrailingSpaces
 * http://stackoverflow.com/questions/10153998/sublime-text-2-view-whitespace-characters
