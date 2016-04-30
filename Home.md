@@ -15,6 +15,7 @@ Welcome to the help wiki!
 nautilus-connect-server
 ```
 
+
 ##### New Ubuntu
 setup
 ```
@@ -25,6 +26,14 @@ sudo vi /etc/samba/smb.conf
 (enable home)
 ```
 AND dont't upgrade! It'll break versions when installing packages - Ubuntu 14.04.03 x86-64
+
+disable HUD ALT and SUPER key hook
+* http://askubuntu.com/questions/151951/how-do-i-prevent-ubuntu-from-capturing-the-alt-key-to-show-the-hud
+```
+sudo apt-get install compizconfig-settings-manager
+```
+* run `ccsm` > `Ubuntu Unity Plugin`
+ 
 
 #### usb disk to some place
 edit `/etc/fstab`
