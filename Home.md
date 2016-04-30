@@ -26,6 +26,17 @@ sudo apt-get install ssh vim samba git build-essential
 sudo smbpasswd –a <userid>
 sudo vi /etc/samba/smb.conf
 (enable home)
+```
+set option to global
+```
+nt acl support = no
+```
+set option to share
+```
+map archive = no
+```
+restart
+```
 sudo service smbd restart
 ```
 ##### Ubuntu 14.04.03 x86-64
