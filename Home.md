@@ -26,6 +26,7 @@ sudo apt-get install ssh vim samba git build-essential
 sudo smbpasswd –a <userid>
 sudo vi /etc/samba/smb.conf
 (enable home)
+sudo service smbd restart
 ```
 ##### Ubuntu 14.04.03 x86-64
 AND dont't upgrade! It'll break versions when installing packages
