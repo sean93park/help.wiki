@@ -27,7 +27,8 @@ sudo smbpasswd –a <userid>
 sudo vi /etc/samba/smb.conf
 (enable home)
 ```
-AND dont't upgrade! It'll break versions when installing packages - Ubuntu 14.04.03 x86-64
+##### Ubuntu 14.04.03 x86-64
+AND dont't upgrade! It'll break versions when installing packages
 
 #### Disable HUD ALT and SUPER key hook
 * http://askubuntu.com/questions/151951/how-do-i-prevent-ubuntu-from-capturing-the-alt-key-to-show-the-hud
