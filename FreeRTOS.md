@@ -16,3 +16,10 @@ git tag "V8.2.2"
 ...
 git push origin --tags
 ```
+
+#### another way
+```
+git tag V9.0.0rc1 refs/remotes/tags/V9.0.0rc1
+git tag V9.0.0rc2 refs/remotes/tags/V9.0.0rc2
+git push origin --tags
+```
