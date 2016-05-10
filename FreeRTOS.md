@@ -4,7 +4,13 @@
 * Where to start: http://www.freertos.org/FreeRTOS-quick-start-guide.html
 
 ## Adding POSIX port
-* ...
+
+### Inside FreeRTOS
+
+* `xTaskGenericCreate`
+* `vTaskStartScheduler`
+  * creates idle task
+  * calls `xPortStartScheduler` to start scheduler
 
 ## ETC
 ### Importing tags
