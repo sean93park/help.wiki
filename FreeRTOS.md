@@ -8,6 +8,7 @@
 ### Inside FreeRTOS
 
 * `xTaskGenericCreate`
+  * `main() > vTaskStartScheduler() > xTaskGenericCreate() > pxPortInitialiseStack()`
 * `vTaskStartScheduler`
   * creates idle task
   * calls `xPortStartScheduler` to start scheduler
